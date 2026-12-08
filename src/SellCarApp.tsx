@@ -2,6 +2,9 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import SellCarHome from "./pages/SellCarHome";
 import SellCarFAQ from "./pages/SellCarFAQ";
 
+import "antd/dist/reset.css";
+import "./index.css";
+
 const SellCarApp = () => {
   return (
     <Routes>
