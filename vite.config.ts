@@ -8,6 +8,9 @@ export default defineConfig({
     federation({
       name: "c24_ui_sell_car",
       filename: "remoteEntry.js",
+      dev: {
+        remoteHmr: true,
+      },
       exposes: {
         "./SellCarApp": "./src/SellCarApp",
       },
